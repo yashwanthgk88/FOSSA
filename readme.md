@@ -3,6 +3,7 @@
 ## webDemoExe
 
 [![Build](https://github.com/pandrr/WebDemoExe/actions/workflows/build.yml/badge.svg)](https://github.com/pandrr/WebDemoExe/actions/workflows/build.yml)
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fyashwanthgk88%2FFOSSA.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Fyashwanthgk88%2FFOSSA?ref=badge_shield)
 
 wrap your web demo into a windows exe format, just like a native demo.
 
@@ -45,3 +46,7 @@ thanks to kb for helping with initial setup!
 
 any help is appreciated. i am not a windows developer, i hope everything here is not too wrong.
 
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fyashwanthgk88%2FFOSSA.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Fyashwanthgk88%2FFOSSA?ref=badge_large)
